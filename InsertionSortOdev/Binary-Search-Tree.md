@@ -1,5 +1,5 @@
 # Binary Search Tree 
-Author: Ilgim Altay Acar
+Author: Ali Sami Saracoğlu
 
 Bu dosya [ Binary Search Treenin ](https://academy.patika.dev/courses/veri-yapilari-ve-algoritmalar/binary-search-tree-proje) çözümünü içermektedir.
 
